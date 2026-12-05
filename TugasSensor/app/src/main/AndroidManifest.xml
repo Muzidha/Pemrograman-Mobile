@@ -14,7 +14,15 @@
         android:name="android.hardware.sensor.compass"
         android:required="false" />
 
-    <!-- Lokasi dipakai untuk menghitung arah kiblat dari posisi pengguna -->
+    <!-- Internet wajib untuk osmdroid load tile OpenStreetMap -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- osmdroid cache tile ke storage (hanya perlu di Android ≤ 9) -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
+    <!-- Lokasi dipakai untuk menghitung arah kiblat dan peta -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 
@@ -43,6 +51,12 @@
             android:exported="false"
             android:parentActivityName=".MainActivity"
             android:screenOrientation="portrait" />
+
+        <activity
+            android:name=".MapsActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity"
+            android:label="@string/judul_peta" />
     </application>
 
 </manifest>

@@ -58,6 +58,9 @@ public class MainActivity extends AppCompatActivity implements PengaturTema.Pend
         findViewById(R.id.kartuKiblat).setOnClickListener(v ->
                 startActivity(new Intent(this, KiblatActivity.class)));
 
+        findViewById(R.id.kartuPeta).setOnClickListener(v ->
+                startActivity(new Intent(this, MapsActivity.class)));
+
         pengaturTema = new PengaturTema(this, this);
         if (!pengaturTema.isSensorTersedia()) {
             tvKategori.setText(R.string.kategori_tidak_tersedia);

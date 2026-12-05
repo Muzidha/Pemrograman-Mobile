@@ -27,6 +27,16 @@
 
     <string name="info_batas">Gelap: di bawah %1$d lux  •  Terang: di atas %2$d lux</string>
 
+    <!-- Peta -->
+    <string name="judul_peta">Peta Lokasi</string>
+    <string name="subjudul_peta">Peta interaktif dengan pin lokasi</string>
+    <string name="lokasi_saya">Lokasi Saya</string>
+    <string name="pasang_pin">Pasang Pin di Lokasi Ini</string>
+    <string name="hapus_pin">Hapus Pin</string>
+    <string name="label_lokasi_saya">Lokasi Saya</string>
+    <string name="menunggu_gps">Menunggu sinyal GPS…</string>
+    <string name="izin_lokasi_ditolak">Izin lokasi diperlukan untuk fitur ini</string>
+
     <!-- Arah Kiblat -->
     <string name="judul_kiblat">Arah Kiblat</string>
     <string name="subjudul_kiblat">Kompas dari sensor akselerometer &amp; magnetometer</string>
